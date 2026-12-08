@@ -37,8 +37,8 @@ mongo = "riptide_db_mongo.mongo:MongoDbDriver"
 [tool.ruff]
 line-length = 120
 
-[tools.ruff.lint]
-select = ["W", "E", "F", "ARG"]
+[tool.ruff.lint]
+select = ["W", "A", "B", "E", "F", "ARG"]
 
 [tool.mypy]
 warn_unused_configs = true
